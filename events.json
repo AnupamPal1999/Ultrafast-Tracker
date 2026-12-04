@@ -1,18 +1,7 @@
 {
-  "last_updated": "2026-12-02 20:32 UTC",
+  "last_updated": "2026-12-04 00:07 UTC",
   "total_events": 3,
   "events": [
-    {
-      "title": "Scientific Events | News & Events | PSI",
-      "organizer": "PSI",
-      "category": "Soft X-Ray & Attosecond",
-      "type": "School",
-      "location": "See Link",
-      "display_date": "Dec 03",
-      "date": "2026-12-03",
-      "link": "https://www.psi.ch/en/news/scientific-events",
-      "description": "Scientific Events Show filters Title From Date To Date 03 Dec 03. December 2026 • 11:00 - 12:02 •Meeting •WBBC/111 03 Dec 8. SteCo Meeting MIC Janoschek, Marc 07 Dec 07. December 2026 • 16:00 - 17:00 •Event •WBGB/019 07 Dec MinT: A Lightweight Beam-O..."
-    },
     {
       "title": "D-PHYS News – Department of Physics | ETH Zurich",
       "organizer": "ETH Zurich",
@@ -34,6 +23,17 @@
       "date": "2027-10-23",
       "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpzY2hsYWd3b3J0ZS9zcGluLW9mZnM&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
       "description": "ETH News All stories that have been tagged with Spin-offs and patents Spark Award 2026: Sharper images for diagnostics News This year, the award for the most promising invention at ETH Zurich goes to a research team from the Department of Physics. Th..."
+    },
+    {
+      "title": "Scientific Events | News & Events | PSI",
+      "organizer": "PSI",
+      "category": "Soft X-Ray & Attosecond",
+      "type": "School",
+      "location": "See Link",
+      "display_date": "Dec 03",
+      "date": "2027-12-03",
+      "link": "https://www.psi.ch/en/news/scientific-events",
+      "description": "Scientific Events Show filters Title From Date To Date 03 Dec 03. December 2026 • 11:00 - 12:02 •Meeting •WBBC/111 03 Dec 8. SteCo Meeting MIC Janoschek, Marc 07 Dec 07. December 2026 • 16:00 - 17:00 •Event •WBGB/019 07 Dec MinT: A Lightweight Beam-O..."
     }
   ]
 }
