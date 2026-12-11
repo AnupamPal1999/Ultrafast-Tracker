@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10 13:27 UTC",
-  "total_events": 2,
+  "last_updated": "2026-12-11 14:00 UTC",
+  "total_events": 3,
   "events": [
     {
       "title": "Scientific Events | News & Events | PSI",
@@ -23,6 +23,17 @@
       "date": "2026-12-16",
       "link": "https://indico.psi.ch/event/18940/",
       "description": "About the workshop The European Synchrotron Light Source Workshop (ESLS) is an annual event to keep the accelerator physics community informed about the operation and project plans of synchrotron light sources in Europe and the Middle East with a foc..."
+    },
+    {
+      "title": "ETH News | ETH Zurich",
+      "organizer": "ETH Zurich",
+      "category": "Soft X-Ray & Attosecond",
+      "type": "Conference",
+      "location": "See Link",
+      "display_date": "23 October",
+      "date": "2027-10-23",
+      "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpzY2hsYWd3b3J0ZS9zcGluLW9mZnM&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "ETH News All stories that have been tagged with Spin-offs and patents Spark Award 2026: Sharper images for diagnostics News This year, the award for the most promising invention at ETH Zurich goes to a research team from the Department of Physics. Th..."
     }
   ]
 }
