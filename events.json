@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11 14:00 UTC",
-  "total_events": 3,
+  "last_updated": "2026-12-12 13:58 UTC",
+  "total_events": 4,
   "events": [
     {
       "title": "Scientific Events | News & Events | PSI",
@@ -25,15 +25,26 @@
       "description": "About the workshop The European Synchrotron Light Source Workshop (ESLS) is an annual event to keep the accelerator physics community informed about the operation and project plans of synchrotron light sources in Europe and the Middle East with a foc..."
     },
     {
-      "title": "ETH News | ETH Zurich",
-      "organizer": "ETH Zurich",
+      "title": "News from SPIE Events",
+      "organizer": "SPIE",
       "category": "Soft X-Ray & Attosecond",
+      "type": "School",
+      "location": "See Link",
+      "display_date": "30 January",
+      "date": "2027-01-30",
+      "link": "https://spie.org/news/events",
+      "description": "Events Events Events Home Event Resources Become an Exhibitor Become a Sponsor Get the SPIE App Event Policies Official Contractors Press Registration Events Calendar All Upcoming Events Conferences Exhibitions SPIE.Online Upcoming Webinars Recorded ..."
+    },
+    {
+      "title": "D-PHYS News – Department of Physics | ETH Zurich",
+      "organizer": "ETH Zurich",
+      "category": "Ultrafast Science & Non-Linear Optics",
       "type": "Conference",
       "location": "See Link",
-      "display_date": "23 October",
-      "date": "2027-10-23",
-      "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpzY2hsYWd3b3J0ZS9zcGluLW9mZnM&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "ETH News All stories that have been tagged with Spin-offs and patents Spark Award 2026: Sharper images for diagnostics News This year, the award for the most promising invention at ETH Zurich goes to a research team from the Department of Physics. Th..."
+      "display_date": "3 September",
+      "date": "2027-09-03",
+      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpay9xdWFudGVud2lzc2Vuc2NoYWZ0ZW4&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "D-PHYS News All stories that have been tagged with Quantum sciences Paradox in the gap - Research - Institute for Quantum Electronics (IQE) - Physics - D-PHYS - Quantum sciences A research team studied energy dissipation in low-dimensional superfluid..."
     }
   ]
 }
