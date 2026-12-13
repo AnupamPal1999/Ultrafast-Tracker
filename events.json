@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 13:58 UTC",
+  "last_updated": "2026-12-13 12:03 UTC",
   "total_events": 4,
   "events": [
     {
@@ -25,26 +25,26 @@
       "description": "About the workshop The European Synchrotron Light Source Workshop (ESLS) is an annual event to keep the accelerator physics community informed about the operation and project plans of synchrotron light sources in Europe and the Middle East with a foc..."
     },
     {
-      "title": "News from SPIE Events",
-      "organizer": "SPIE",
+      "title": "ETH News | ETH Zurich",
+      "organizer": "ETH Zurich",
       "category": "Soft X-Ray & Attosecond",
-      "type": "School",
+      "type": "Conference",
       "location": "See Link",
-      "display_date": "30 January",
-      "date": "2027-01-30",
-      "link": "https://spie.org/news/events",
-      "description": "Events Events Events Home Event Resources Become an Exhibitor Become a Sponsor Get the SPIE App Event Policies Official Contractors Press Registration Events Calendar All Upcoming Events Conferences Exhibitions SPIE.Online Upcoming Webinars Recorded ..."
+      "display_date": "19 December",
+      "date": "2026-12-19",
+      "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpaw&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "ETH News All stories that have been tagged with Physics Hungering for knowledge: Where enjoyment has a rendezvous with science News Why does bread turn golden brown when it’s baked? Just what makes a sauce creamy, and why does an egg change its consi..."
     },
     {
       "title": "D-PHYS News – Department of Physics | ETH Zurich",
       "organizer": "ETH Zurich",
-      "category": "Ultrafast Science & Non-Linear Optics",
-      "type": "Conference",
+      "category": "Soft X-Ray & Attosecond",
+      "type": "School",
       "location": "See Link",
-      "display_date": "3 September",
-      "date": "2027-09-03",
-      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpay9xdWFudGVud2lzc2Vuc2NoYWZ0ZW4&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "D-PHYS News All stories that have been tagged with Quantum sciences Paradox in the gap - Research - Institute for Quantum Electronics (IQE) - Physics - D-PHYS - Quantum sciences A research team studied energy dissipation in low-dimensional superfluid..."
+      "display_date": "17 June",
+      "date": "2027-06-17",
+      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=c3BlY2lhbGludGVyZXN0OnBoeXMvcXVhbnR1bQ&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "D-PHYS News All stories that have been tagged with Institute for Quantum Electronics (IQE) Paradox in the gap - Research - Institute for Quantum Electronics (IQE) - Physics - D-PHYS - Quantum sciences A research team studied energy dissipation in low..."
     }
   ]
 }
