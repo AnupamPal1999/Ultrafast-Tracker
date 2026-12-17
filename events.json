@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-16 11:15 UTC",
-  "total_events": 5,
+  "last_updated": "2026-12-17 04:58 UTC",
+  "total_events": 2,
   "events": [
     {
-      "title": "34th European Synchrotron Light Source Workshop (ESLS)  (14-December 16, 2026): Overview · Indico",
-      "organizer": "PSI",
-      "category": "Soft X-Ray & Attosecond",
-      "type": "Conference",
+      "title": "D-PHYS News – Department of Physics | ETH Zurich",
+      "organizer": "ETH Zurich",
+      "category": "Ultrafast Science & Non-Linear Optics",
+      "type": "School",
       "location": "See Link",
-      "display_date": "16th December 2026",
-      "date": "2026-12-16",
-      "link": "https://indico.psi.ch/event/18940/",
-      "description": "About the workshop The European Synchrotron Light Source Workshop (ESLS) is an annual event to keep the accelerator physics community informed about the operation and project plans of synchrotron light sources in Europe and the Middle East with a foc..."
+      "display_date": "17 June",
+      "date": "2027-06-17",
+      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=c3BlY2lhbGludGVyZXN0OnBoeXMvc29saWQtc3RhdGU&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "D-PHYS News All stories that have been tagged with Laboratory for Solid State Physics (LFKP) Staying open to the next surprise - Laboratory for Solid State Physics (LFKP) - Physics - D-PHYS - People A conversation with Dr Antonius Armanious about unc..."
     },
     {
       "title": "ETH News | ETH Zurich",
@@ -19,43 +19,10 @@
       "category": "Soft X-Ray & Attosecond",
       "type": "Conference",
       "location": "See Link",
-      "display_date": "19 December",
-      "date": "2026-12-19",
-      "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpaw&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "ETH News All stories that have been tagged with Physics Hungering for knowledge: Where enjoyment has a rendezvous with science News Why does bread turn golden brown when it’s baked? Just what makes a sauce creamy, and why does an egg change its consi..."
-    },
-    {
-      "title": "D-PHYS News – Department of Physics | ETH Zurich",
-      "organizer": "ETH Zurich",
-      "category": "Soft X-Ray & Attosecond",
-      "type": "School",
-      "location": "See Link",
-      "display_date": "January 6-8",
-      "date": "2027-01-06",
-      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=c3BlY2lhbGludGVyZXN0OnBoeXMvcGFydGljbGUtcGh5c2ljcw&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "D-PHYS News All stories that have been tagged with Particle Physics (IPA) Pretraining makes AI better at interpreting neutrino interactions - Particle physics - Research - Physics - Particle Physics (IPA) - D-PHYS Researchers from the Institute for P..."
-    },
-    {
-      "title": "Scientific Events | News & Events | PSI",
-      "organizer": "PSI",
-      "category": "Soft X-Ray & Attosecond",
-      "type": "School",
-      "location": "See Link",
-      "display_date": "Dec 14",
-      "date": "2027-12-14",
-      "link": "https://www.psi.ch/en/news/scientific-events",
-      "description": "Scientific Events Show filters Title From Date To Date 14 Dec 14. - 16. December 2026 •Conference •001, WHGA 14 Dec 34th European Synchrotron Light Source Workshop (ESLS) Kallestrup, Jonas 18 Dec 18. December 2026 • 11:15 - 12:15 •Auditorium (WHGA/00..."
-    },
-    {
-      "title": "SPIE Astronomical Telescopes + Instrumentation",
-      "organizer": "SPIE",
-      "category": "Ultrafast Science & Non-Linear Optics",
-      "type": "Conference",
-      "location": "See Link",
-      "display_date": "14 July 2028",
-      "date": "2028-07-14",
-      "link": "https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation",
-      "description": "- Titles include Gentle Introduction to Quantum Optics for Technologists, Makaliʻi in Hawaiʻi: Twenty Years of the Subaru Telescope Project, Silicon Wafer Metrology using Optical Coherence Tomography, and more. - Titles include Gentle Introduction to..."
+      "display_date": "23 October",
+      "date": "2027-10-23",
+      "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpzY2hsYWd3b3J0ZS9zcGluLW9mZnM&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "ETH News All stories that have been tagged with Spin-offs and patents Spark Award 2026: Sharper images for diagnostics News This year, the award for the most promising invention at ETH Zurich goes to a research team from the Department of Physics. Th..."
     }
   ]
 }
