@@ -1,28 +1,17 @@
 {
-  "last_updated": "2026-12-27 04:45 UTC",
-  "total_events": 3,
+  "last_updated": "2026-12-28 05:09 UTC",
+  "total_events": 2,
   "events": [
-    {
-      "title": "SPIE Defense + Security",
-      "organizer": "SPIE",
-      "category": "Ultrafast Science & Non-Linear Optics",
-      "type": "Conference",
-      "location": "See Link",
-      "display_date": "22 April",
-      "date": "2027-04-22",
-      "link": "https://spie.org/conferences-and-exhibitions/defense-and-security",
-      "description": "Registration is now open! Make plans to join your community in Orlando, Florida in April. Explore the 2027 call for papers and submit your recent work to the premier international conference on advanced technologies for defense and security. This SPI..."
-    },
     {
       "title": "D-PHYS News – Department of Physics | ETH Zurich",
       "organizer": "ETH Zurich",
-      "category": "Soft X-Ray & Attosecond",
-      "type": "School",
+      "category": "Ultrafast Science & Non-Linear Optics",
+      "type": "Conference",
       "location": "See Link",
       "display_date": "17 June",
       "date": "2027-06-17",
-      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=c3BlY2lhbGludGVyZXN0OnBoeXMvcXVhbnR1bQ&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "D-PHYS News All stories that have been tagged with Institute for Quantum Electronics (IQE) Nonlinear control - Research - Institute for Quantum Electronics (IQE) - Physics - D-PHYS - Quantum sciences A research team working with trapped ions set asid..."
+      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpay90ZWlsY2hlbnBoeXNpaw&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "D-PHYS News All stories that have been tagged with Particle physics Pretraining makes AI better at interpreting neutrino interactions - Particle physics - Research - Physics - Particle Physics (IPA) - D-PHYS Researchers from the Institute for Particl..."
     },
     {
       "title": "ETH News | ETH Zurich",
