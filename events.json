@@ -1,7 +1,18 @@
 {
-  "last_updated": "2026-12-29 06:18 UTC",
+  "last_updated": "2026-12-30 05:21 UTC",
   "total_events": 3,
   "events": [
+    {
+      "title": "D-PHYS News – Department of Physics | ETH Zurich",
+      "organizer": "ETH Zurich",
+      "category": "Soft X-Ray & Attosecond",
+      "type": "School",
+      "location": "See Link",
+      "display_date": "January 6-8",
+      "date": "2027-01-06",
+      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=c3BlY2lhbGludGVyZXN0OnBoeXMvcGFydGljbGUtcGh5c2ljcw&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
+      "description": "D-PHYS News All stories that have been tagged with Particle Physics (IPA) Pretraining makes AI better at interpreting neutrino interactions - Particle physics - Research - Physics - Particle Physics (IPA) - D-PHYS Researchers from the Institute for P..."
+    },
     {
       "title": "âSPIE Conferences App - App Store",
       "organizer": "SPIE",
@@ -14,26 +25,15 @@
       "description": "Hold the program and exhibition guides for all current and upcoming SPIE conferences and exhibitions in the palm of your hand. â¢ Complete programs of all SPIE symposia including events, exhibitors, and participants. â¢ Sync My Schedule between your ..."
     },
     {
-      "title": "D-PHYS News – Department of Physics | ETH Zurich",
-      "organizer": "ETH Zurich",
+      "title": "SPIE Astronomical Telescopes + Instrumentation",
+      "organizer": "SPIE",
       "category": "Ultrafast Science & Non-Linear Optics",
       "type": "Conference",
       "location": "See Link",
-      "display_date": "3 September",
-      "date": "2027-09-03",
-      "link": "https://phys.ethz.ch/news-and-events/d-phys-news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpay9xdWFudGVud2lzc2Vuc2NoYWZ0ZW4&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "D-PHYS News All stories that have been tagged with Quantum sciences Nonlinear control - Research - Institute for Quantum Electronics (IQE) - Physics - D-PHYS - Quantum sciences A research team working with trapped ions set aside well-established line..."
-    },
-    {
-      "title": "ETH News | ETH Zurich",
-      "organizer": "ETH Zurich",
-      "category": "Soft X-Ray & Attosecond",
-      "type": "Conference",
-      "location": "See Link",
-      "display_date": "19 December",
-      "date": "2027-12-19",
-      "link": "https://ethz.ch/en/news-and-events/eth-news/news.html?TAG=bmV3czpmb3JtYXRlL3BoeXNpaw&path=L2NvbnRlbnQvc3BlY2lhbGludGVyZXN0L3BoeXMvZC1waHlzL2VuL25ld3MtYW5kLWV2ZW50cy9qY3I6Y29udGVudC9wYXIvbmV3c2ZlZWQ",
-      "description": "ETH News All stories that have been tagged with Physics Hungering for knowledge: Where enjoyment has a rendezvous with science News Why does bread turn golden brown when it’s baked? Just what makes a sauce creamy, and why does an egg change its consi..."
+      "display_date": "14 July 2028",
+      "date": "2028-07-14",
+      "link": "https://spie.org/conferences-and-exhibitions/astronomical-telescopes-and-instrumentation",
+      "description": "- Titles include SmartIPL: Smartphone Based Introductory Physics Labs, Wide-Angle Catadioptric Lens Systems with Exploratory CODE V Examples, Laser Diode Beams and Optics: Modeling and Design using Zemax OpticStudio®, and more. - Titles include Smart..."
     }
   ]
 }
